@@ -1,0 +1,60 @@
+html, body {
+  margin:0; padding:0;
+  height:100%;
+  scroll-snap-type: y mandatory;
+  overflow-y: scroll;
+  scroll-behavior: smooth; /* плавный скролл */
+}
+
+/* Общие стили для слайдов */
+.slide {
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  scroll-snap-align:start;
+  padding:20px;
+  color:#fff;
+}
+
+.slide h1 {
+  font-family: 'Pacifico', cursive;
+  font-size:3.5em;
+  margin:0 0 20px;
+  animation: fadeInDown 1s ease;
+}
+
+.slide p {
+  font-family: 'Baloo 2', sans-serif;
+  font-size:1.6em;
+  max-width:600px;
+  animation: fadeInUp 1.5s ease;
+}
+
+/* Яркие градиенты */
+.slide1 { background: linear-gradient(135deg, #ff006e, #ffbe0b); }
+.slide2 { background: linear-gradient(135deg, #00f5d4, #06d6a0); }
+.slide3 { background: linear-gradient(135deg, #8338ec, #3a86ff); }
+.slide4 { background: linear-gradient(135deg, #f15bb5, #ff9f1c); }
+.slide5 { background: linear-gradient(135deg, #2ec4b6, #e71d36); }
+
+footer {
+  font-family: 'Fredoka One', cursive;
+  font-size:1.2em;
+  color:#fff;
+  background:#111;
+  padding:30px;
+  text-align:center;
+}
+
+/* Анимации */
+@keyframes fadeInDown {
+  from { opacity:0; transform:translateY(-30px); }
+  to { opacity:1; transform:translateY(0); }
+}
+@keyframes fadeInUp {
+  from { opacity:0; transform:translateY(30px); }
+  to { opacity:1; transform:translateY(0); }
+}
